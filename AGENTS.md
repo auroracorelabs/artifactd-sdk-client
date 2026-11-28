@@ -19,3 +19,6 @@ This repository is **public on GitHub**. Treat every commit, issue, pull request
 
 - Registry publish credentials belong only in GitHub Actions secrets or the `sdk-release` environment — never in the tree.
 - Follow repository `VERSION`, `CHANGELOG.md`, and existing workflow patterns for releases.
+## Git
+
+Never add `Co-authored-by` / `Co-Authored-By` trailers, "Generated with ..." lines or any AI attribution to commits, PR/MR descriptions or anything pushed. See `no-co-authored-by-commits.mdc` in the shared Cursor rules.
